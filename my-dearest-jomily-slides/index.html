@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <title>My dearest Jomily ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="hearts" aria-hidden="true"></canvas>
+  <audio id="music" loop></audio>
+
+  <header class="topbar">
+    <a class="brand" href="#home">My dearest Jomily <span>♡</span></a>
+    <nav><a href="#memories" data-slide="1">Memories</a><a href="#birthday" data-slide="2">Birthday</a><a href="#little-things" data-slide="3">Little things</a></nav>
+    <div class="top-actions">
+      <button id="musicBtn" class="round-btn" title="Play music">♫</button>
+      <button id="settingsBtn" class="round-btn" title="Customize website">⚙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section slide active" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A tiny corner of the internet, made for you</p>
+        <h1 id="heroTitle">My dearest Jomily<span>♡</span></h1>
+        <p id="heroIntro" class="lead">If I could wrap every good thought I have about you into a gift, it would look a little like this.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#birthday">There's something for you <span>↘</span></a>
+          <a class="btn ghost" href="#memories">Take a little trip with me</a>
+        </div>
+        <div class="tiny-note">made with love, patience, and a ridiculous amount of affection</div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-frame hero-frame">
+          <img id="heroPhoto" src="assets/hero-placeholder.svg" alt="A favorite photo">
+          <span class="photo-sticker">my favorite view ✿</span>
+        </div>
+        <span class="scribble s1">you make life softer</span>
+        <span class="scribble s2">♡</span>
+      </div>
+    </section>
+<section class="section memories slide" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">little moments, big feelings</p>
+        <h2>Our memory wall<span>♡</span></h2>
+        <p>Every picture holds a moment I'd happily live through again.</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="gallery-card tall"><img id="galleryPhoto1" src="assets/photo-1-placeholder.svg" alt="Memory one"><figcaption><span>01</span><b id="caption1">A day worth keeping</b></figcaption></figure>
+        <figure class="gallery-card"><img id="galleryPhoto2" src="assets/photo-2-placeholder.svg" alt="Memory two"><figcaption><span>02</span><b id="caption2">Your favorite smile</b></figcaption></figure>
+        <figure class="gallery-card"><img id="galleryPhoto3" src="assets/photo-3-placeholder.svg" alt="Memory three"><figcaption><span>03</span><b id="caption3">One of my happy places</b></figcaption></figure>
+      </div>
+      <p class="gallery-hint">Tip: use the ⚙ settings button to replace these pictures with your own photos.</p>
+    </section>
+
+    <section class="birthday section slide" id="birthday">
+      <div class="birthday-art"><div class="cake">🎂</div><span class="sparkle sp-a">✦</span><span class="sparkle sp-b">✧</span><span class="birthday-tag">today is all about you</span></div>
+      <div class="birthday-copy">
+        <p class="eyebrow">a very special day</p>
+        <h2 id="birthdayHeading">Happy Birthday, Jomily!</h2>
+        <p id="birthdayIntro">Today, the world gets to celebrate the person who makes my world brighter.</p>
+        <button class="btn primary" id="openBirthday">Open your birthday letter <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="section little-things slide" id="little-things">
+      <div class="section-heading">
+        <p class="eyebrow">because you deserve reminders</p>
+        <h2>A few little things<span>♡</span></h2>
+        <p>Tap around. I left some love in unexpected places.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">✿</span><h3>A reason to smile</h3>
+          <p id="reasonText">Press the button. I'll remind you of something I adore about you.</p>
+          <button class="text-btn" id="reasonBtn">Tell me one →</button>
+        </article>
+        <article class="feature-card quiz-card">
+          <span class="feature-icon">♡</span><h3>How well do you know us?</h3>
+          <p id="quizQuestion">Ready for a tiny little love quiz?</p>
+          <div id="quizChoices" class="quiz-choices"></div>
+          <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+          <button class="text-btn" id="startQuiz">Start the quiz →</button>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">✧</span><h3>Make a little wish</h3>
+          <p>Close your eyes for a second, think of something lovely, then make a wish.</p>
+          <button class="text-btn" id="wishBtn">Make a wish ✨</button>
+          <p id="wishFeedback" class="quiz-feedback" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing section slide" id="closing">
+      <p class="eyebrow">one last thing</p>
+      <h2>In every version of my story,<br>I'm glad I get to know you.</h2>
+      <p id="closingLine">Thank you for being you. That's already more than enough.</p>
+      <a class="btn primary" href="#home">Back to the beginning ↑</a>
+      <div class="signature-mark">with all my love <span>♡</span></div>
+    </section>
+  </main>
+
+  <div class="slide-controls" aria-label="Slide navigation">
+    <button id="prevSlide" class="slide-arrow" aria-label="Previous slide">←</button>
+    <div id="slideDots" class="slide-dots"></div>
+    <span id="slideCount">01 / 05</span>
+    <button id="nextSlide" class="slide-arrow" aria-label="Next slide">→</button>
+  </div>
+
+  <footer>made especially for <span id="footerName">Jomily</span> · <span id="footerYear"></span></footer>
+
+  <section class="modal" id="letterModal" aria-hidden="true">
+    <div class="letter-paper">
+      <button class="close-btn" id="closeLetter" aria-label="Close">×</button>
+      <div class="envelope-icon">💌</div>
+      <p class="eyebrow">a letter, just for you</p>
+      <h2 id="letterTitle">Happy Birthday, my love.</h2>
+      <div class="long-letter" id="longLetter"></div>
+      <p class="letter-signature" id="letterSignature">Always yours,</p>
+      <button class="btn primary" id="letterDone">Keep this in your heart ♡</button>
+    </div>
+  </section>
+
+  <aside class="settings" id="settingsPanel" aria-hidden="true">
+    <div class="settings-head"><div><p class="eyebrow">make it personal</p><h2>Customize your page</h2></div><button class="close-btn" id="closeSettings">×</button></div>
+    <label>Her name<input id="nameInput" value="Jomily"></label>
+    <label>Hero headline<input id="heroTitleInput" value="To my favorite person ♡"></label>
+    <label>Intro message<textarea id="heroIntroInput" rows="2"></textarea></label>
+    <label>Birthday heading<input id="birthdayHeadingInput" value="Happy Birthday, Jomily!"></label>
+    <label>Birthday intro<textarea id="birthdayIntroInput" rows="2"></textarea></label>
+    <label>Long birthday message<textarea id="letterInput" rows="10"></textarea></label>
+    <label>Letter sign-off<input id="signatureInput" value="Always yours,"></label>
+    <label>Closing message<textarea id="closingInput" rows="2"></textarea></label>
+    <div class="settings-divider"></div>
+    <h3>Replace the pictures</h3>
+    <p class="settings-help">Choose photos from your device. They preview on this page. For the photos to appear for everyone after publishing, also add them to the site's <code>assets</code> folder (instructions in README).</p>
+    <label>Hero photo<input type="file" id="heroUpload" accept="image/*"></label>
+    <label>Memory photo 1<input type="file" id="photoUpload1" accept="image/*"></label>
+    <label>Memory photo 2<input type="file" id="photoUpload2" accept="image/*"></label>
+    <label>Memory photo 3<input type="file" id="photoUpload3" accept="image/*"></label>
+    <div class="settings-divider"></div>
+    <h3>Make the interactions yours</h3>
+    <label>Reasons she makes you smile <span class="micro">(one per line)</span><textarea id="reasonsInput" rows="5"></textarea></label>
+    <label>Quiz question<input id="quizQuestionInput"></label>
+    <label>Quiz choices <span class="micro">(one per line; first line is the correct answer)</span><textarea id="quizInput" rows="4"></textarea></label>
+    <label>Accent color<input type="color" id="colorInput" value="#d95782"></label>
+    <label>Background music<input type="file" id="musicInput" accept="audio/*"></label>
+    <button class="btn primary full" id="saveSettings">Save my changes</button>
+    <p class="settings-help">Text settings are saved in this browser. Photo and music selections preview in this session. See README for publishing photos/music so visitors can see and hear them.</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <script src="script.js"></script>
+</body>
+</html>
